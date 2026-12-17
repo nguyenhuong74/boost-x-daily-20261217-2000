@@ -1,8 +1,8 @@
 # boost-x-daily-20261217-2000
 
-[![make.fun bounty](https://make.fun/badge/boost-x-daily-20261217-2000.svg)](https://make.fun/bounty/boost-x-daily-20261217-2000)
-[![rank](https://make.fun/badge/nguyenhuong74/boost-x-daily-20261217-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261217-2000)
-[![reward](https://make.fun/badge/nguyenhuong74/boost-x-daily-20261217-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261217-2000)
+[![make.fun · boost-x-daily-20261217-2000](https://make.fun/badge/boost-x-daily-20261217-2000.svg)](https://make.fun/bounty/boost-x-daily-20261217-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261217-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261217-2000/nguyenhuong74/boost-x-daily-20261217-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261217-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261217-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261217-2000/nguyenhuong74/boost-x-daily-20261217-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261217-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261217-2000)
 
 Four recent @makefunai stories about people shipping with AI get quoted
 for this daily round, each quote carrying the play code
